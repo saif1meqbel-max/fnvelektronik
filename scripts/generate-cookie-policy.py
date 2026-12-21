@@ -184,15 +184,6 @@ TITLE_RU = {
   "contact": "8. Связаться с нами",
 }
 
-def extract_nav_inner(path):
-    text = open(path, encoding="utf-8").read()
-    start = text.index("<nav")
-    start = text.index(">", start) + 1
-    end = text.index("</nav>", start)
-    return text[start:end].strip()
-
-NAV = extract_nav_inner(ROOT / "documents.html")
-FOOTER = open(ROOT / "index.html", encoding="utf-8").read().split("<footer>")[1].split("</footer>")[0]
 
 sections = ""
 for key, title_tr, bodies in SECTIONS:
@@ -204,28 +195,15 @@ for key, title_tr, bodies in SECTIONS:
       </section>
 '''
 
-html = f'''<!DOCTYPE html>
-<html lang="tr">
-<head>
-  <script>try{{var l=localStorage.getItem('fnv-lang');if(l==='en'||l==='ru')document.documentElement.classList.add('lang-'+l);}}catch(e){{}}</script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="assets/logo-mark.png" type="image/png" />
-  <link rel="apple-touch-icon" href="assets/logo-mark.png" />
-  <title>Çerez Politikası — FNV Elektronik</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/site.css?v=41" />
-</head>
-<body>
-
-<nav class="nav solid" id="mainNav">
-{NAV}
-</nav>
-
+html = f'''---
+title:
+  tr: "Çerez Politikası — FNV Elektronik"
+  en: "Cookie Policy — FNV Elektronik"
+  ru: "Политика cookie — FNV Elektronik"
+navSolid: true
+---
 <section class="svc-hero">
-  <div class="svc-hero-bg" style="background-image:url('assets/istanbul-skyline.png')"></div>
+  <div class="svc-hero-bg" style="background-image:url('/assets/istanbul-skyline.png')"></div>
   <div class="svc-hero-content">
     <div class="crumb">
       <a href="index.html">{L("Ana Sayfa", "Home", "Главная")}</a>
@@ -244,13 +222,7 @@ html = f'''<!DOCTYPE html>
   </div>
 </section>
 
-<footer>{FOOTER}
-</footer>
-
-<script src="assets/site.js?v=41"></script>
-</body>
-</html>
 '''
 
-(ROOT / "cookie-policy.html").write_text(html, encoding="utf-8")
-print("Wrote cookie-policy.html")
+(ROOT / "src" / "pages" / "cookie-policy.html").write_text(html, encoding="utf-8")
+print("Wrote src/pages/cookie-policy.html")

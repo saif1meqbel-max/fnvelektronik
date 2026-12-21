@@ -5,12 +5,15 @@ alwaysApply: true
 
 # Auto-push to GitHub
 
+This is an Eleventy site: edit files under `src/`, never `_site/`. See README.md.
+
 After completing any code or content change in this repository:
 
-1. Stage the relevant files (do not commit secrets).
-2. Create a concise commit message focused on why.
-3. Push to `origin main` immediately.
-4. Do not ask the user for permission to push — they have granted standing permission.
+1. Run `npm run build` and make sure it succeeds. Pushing to `main` deploys the site.
+2. Stage the relevant files (do not commit secrets).
+3. Create a concise commit message focused on why.
+4. Push to `origin main` immediately.
+5. Do not ask the user for permission to push — they have granted standing permission.
 
 Only skip pushing if:
 - There are no changes to commit.
