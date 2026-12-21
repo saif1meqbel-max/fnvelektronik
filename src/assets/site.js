@@ -335,7 +335,7 @@ function initQuoteModal() {
   return modal;
 }
 
-function openQuoteModal(presetService) {
+function openQuoteModal(presetService, extra = {}) {
   const modal = initQuoteModal();
   const form = modal.querySelector('#quoteForm');
   const success = modal.querySelector('#quoteSuccess');
@@ -345,6 +345,8 @@ function openQuoteModal(presetService) {
   form.querySelector('#quoteServices')?.classList.remove('is-error');
   form.querySelector('#quoteServiceError')?.setAttribute('hidden', '');
   if (presetService) setQuoteServices(form, presetService);
+  if (extra.size) form.querySelector('#quoteSize').value = extra.size;
+  if (extra.message) form.querySelector('#quoteMessage').value = extra.message;
   const countrySel = modal.querySelector('#quoteCountry');
   if (countrySel) countrySel.value = 'TR';
   modal.classList.add('open');
@@ -439,6 +441,22 @@ document.addEventListener('click', e => {
   e.preventDefault();
   openQuoteModal(trigger.dataset.service || trigger.dataset.quoteService || '');
 });
+
+// Homepage quick-quote bar: opens the quote form with its choices filled in.
+const heroQuick = document.getElementById('heroQuick');
+if (heroQuick) {
+  heroQuick.addEventListener('submit', e => {
+    e.preventDefault();
+    const service = heroQuick.elements.service.value;
+    const typeSel = heroQuick.elements.type;
+    const typeLabel = typeSel.value ? typeSel.options[typeSel.selectedIndex].text : '';
+    const typeHead = heroQuick.querySelector('label[for="hq-type"]').textContent.trim();
+    openQuoteModal(service, {
+      size: heroQuick.elements.size.value,
+      message: typeLabel ? `${typeHead}: ${typeLabel}\n` : '',
+    });
+  });
+}
 
 function selectHomeService(id, scroll = true) {
   const cards = document.querySelectorAll('.sg.sg-12 .sc-card[data-service]');

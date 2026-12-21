@@ -4,6 +4,6 @@ export default {
   langs: ["tr", "en", "ru"],
   defaultLang: "tr",
   // Bump these when site.css / site.js change so browsers fetch the new file.
-  cssVersion: 49,
-  jsVersion: 46,
+  cssVersion: 55,
+  jsVersion: 47,
 };
