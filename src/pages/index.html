@@ -4,16 +4,11 @@ title:
   en: "FNV Elektronik — Low-Current Electrical Systems"
   ru: "FNV Elektronik — Слаботочные системы"
 footer: home
-navSolid: true
 ---
 <!-- ══════════════════════════════════════════════ HERO -->
-<section class="hero hero--split">
+<section class="hero hero--cinema">
+  <div class="hero-bg" id="heroBg" style="background-image:url('/assets/hero-istanbul.png')"></div>
   <div class="hero-content">
-    <div class="hero-tag">
-      <span data-lang="tr">Elektrik Zayıf Akım Sistemleri — 2005'ten Beri</span>
-      <span data-lang="en">Low-Current Electrical Systems — Since 2005</span>
-      <span data-lang="ru">Слаботочные системы — с 2005 года</span>
-    </div>
     <div class="hero-partner">
       <span data-lang="tr">Honeywell Platinum İş Ortağı</span>
       <span data-lang="en">Honeywell Platinum Partner</span>
@@ -29,23 +24,103 @@ navSolid: true
       <span data-lang="en">From fire detection to smart building automation — integrated system solutions that future-proof your buildings.</span>
       <span data-lang="ru">От пожарной сигнализации до автоматизации — комплексные решения для ваших зданий.</span>
     </p>
-    <div class="hero-actions">
-      <a href="#hizmetler" class="btn-primary">
-        <span data-lang="tr">Hizmetlerimiz</span><span data-lang="en">Our Services</span><span data-lang="ru">Услуги</span>
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-      <button type="button" class="btn-ghost quote-trigger">
-        <span data-lang="tr">Teklif Al</span><span data-lang="en">Get a Quote</span><span data-lang="ru">Запросить смету</span>
-      </button>
-    </div>
   </div>
-  <div class="hero-media">
-    <img class="hero-media-img" src="/assets/projects/ref12-rixos-downtown.jpg" alt="Rixos Downtown Hotel, Antalya" width="900" height="500" fetchpriority="high" />
-    <div class="hero-badge">
-      <strong>500+</strong>
-      <span><span data-lang="tr">tamamlanan proje</span><span data-lang="en">projects delivered</span><span data-lang="ru">реализованных проектов</span></span>
-    </div>
-  </div>
+  <form class="hero-quick" id="heroQuick" aria-label="Quick quote">
+      <div class="hq-field">
+        <label class="hq-label" for="hq-service"><span data-lang="tr">Hizmet</span><span data-lang="en">Service</span><span data-lang="ru">Услуга</span></label>
+        <select class="hq-select" id="hq-service" name="service">
+          <option value="" data-lang="tr">Tümü</option>
+          <option value="" data-lang="en">Any</option>
+          <option value="" data-lang="ru">Любой</option>
+          <option value="fire" data-lang="tr">Yangın Alarm</option>
+          <option value="fire" data-lang="en">Fire Alarm</option>
+          <option value="fire" data-lang="ru">Пожарная сигнализация</option>
+          <option value="access" data-lang="tr">Erişim Kontrol</option>
+          <option value="access" data-lang="en">Access Control</option>
+          <option value="access" data-lang="ru">Контроль доступа</option>
+          <option value="data" data-lang="tr">Data ve Altyapı</option>
+          <option value="data" data-lang="en">Data & Infrastructure</option>
+          <option value="data" data-lang="ru">Data и инфраструктура</option>
+          <option value="hotel-door" data-lang="tr">Otel Kapı Sistemleri</option>
+          <option value="hotel-door" data-lang="en">Hotel Door Systems</option>
+          <option value="hotel-door" data-lang="ru">Дверные системы для отелей</option>
+          <option value="pa" data-lang="tr">Genel Anons ve Sesli Alarm</option>
+          <option value="pa" data-lang="en">Public Address & Voice Alarm</option>
+          <option value="pa" data-lang="ru">Оповещение</option>
+          <option value="mechanical" data-lang="tr">Mekanik Otomasyon</option>
+          <option value="mechanical" data-lang="en">Mechanical Automation</option>
+          <option value="mechanical" data-lang="ru">Механическая автоматизация</option>
+          <option value="phone" data-lang="tr">Telefon / VoIP</option>
+          <option value="phone" data-lang="en">Phone / VoIP</option>
+          <option value="phone" data-lang="ru">Телефония / VoIP</option>
+          <option value="intercom" data-lang="tr">IP İntercom</option>
+          <option value="intercom" data-lang="en">IP Intercom</option>
+          <option value="intercom" data-lang="ru">IP-домофон</option>
+          <option value="cctv" data-lang="tr">CCTV</option>
+          <option value="cctv" data-lang="en">CCTV</option>
+          <option value="cctv" data-lang="ru">Видеонаблюдение</option>
+          <option value="lighting" data-lang="tr">Bina ve Aydınlatma Otomasyonu</option>
+          <option value="lighting" data-lang="en">Building & Lighting Automation</option>
+          <option value="lighting" data-lang="ru">Автоматизация зданий</option>
+          <option value="nurse" data-lang="tr">Hemşire Çağrı ve Mavi Kod</option>
+          <option value="nurse" data-lang="en">Nurse Call & Code Blue</option>
+          <option value="nurse" data-lang="ru">Вызов медсестры</option>
+          <option value="iptv" data-lang="tr">IPTV</option>
+          <option value="iptv" data-lang="en">IPTV</option>
+          <option value="iptv" data-lang="ru">IPTV</option>
+        </select>
+      </div>
+      <div class="hq-field">
+        <label class="hq-label" for="hq-type"><span data-lang="tr">Proje Türü</span><span data-lang="en">Project Type</span><span data-lang="ru">Тип объекта</span></label>
+        <select class="hq-select" id="hq-type" name="type">
+          <option value="" data-lang="tr">Tümü</option>
+          <option value="" data-lang="en">Any</option>
+          <option value="" data-lang="ru">Любой</option>
+          <option value="hotel" data-lang="tr">Otel</option>
+          <option value="hotel" data-lang="en">Hotel</option>
+          <option value="hotel" data-lang="ru">Отель</option>
+          <option value="hospital" data-lang="tr">Hastane</option>
+          <option value="hospital" data-lang="en">Hospital</option>
+          <option value="hospital" data-lang="ru">Больница</option>
+          <option value="office" data-lang="tr">Ofis / Genel Merkez</option>
+          <option value="office" data-lang="en">Office / HQ</option>
+          <option value="office" data-lang="ru">Офис</option>
+          <option value="residential" data-lang="tr">Konut</option>
+          <option value="residential" data-lang="en">Residential</option>
+          <option value="residential" data-lang="ru">Жилой комплекс</option>
+          <option value="mall" data-lang="tr">AVM / Perakende</option>
+          <option value="mall" data-lang="en">Mall / Retail</option>
+          <option value="mall" data-lang="ru">ТРЦ / Ритейл</option>
+          <option value="airport" data-lang="tr">Havalimanı / Ulaşım</option>
+          <option value="airport" data-lang="en">Airport / Transport</option>
+          <option value="airport" data-lang="ru">Аэропорт / Транспорт</option>
+          <option value="industrial" data-lang="tr">Endüstriyel / Fabrika</option>
+          <option value="industrial" data-lang="en">Industrial / Factory</option>
+          <option value="industrial" data-lang="ru">Промышленный объект</option>
+          <option value="other" data-lang="tr">Diğer</option>
+          <option value="other" data-lang="en">Other</option>
+          <option value="other" data-lang="ru">Другое</option>
+        </select>
+      </div>
+      <div class="hq-field">
+        <label class="hq-label" for="hq-size"><span data-lang="tr">Proje Ölçeği</span><span data-lang="en">Project Size</span><span data-lang="ru">Масштаб</span></label>
+        <select class="hq-select" id="hq-size" name="size">
+          <option value="" data-lang="tr">Tümü</option>
+          <option value="" data-lang="en">Any</option>
+          <option value="" data-lang="ru">Любой</option>
+          <option value="small" data-lang="tr">Küçük (&lt; 1.000 m²)</option>
+          <option value="small" data-lang="en">Small (&lt; 1,000 m²)</option>
+          <option value="small" data-lang="ru">Малый (&lt; 1 000 м²)</option>
+          <option value="medium" data-lang="tr">Orta (1.000–10.000 m²)</option>
+          <option value="medium" data-lang="en">Medium (1,000–10,000 m²)</option>
+          <option value="medium" data-lang="ru">Средний (1 000–10 000 м²)</option>
+          <option value="large" data-lang="tr">Büyük (&gt; 10.000 m²)</option>
+          <option value="large" data-lang="en">Large (&gt; 10,000 m²)</option>
+          <option value="large" data-lang="ru">Крупный (&gt; 10 000 м²)</option>
+        </select>
+      </div>
+    <button type="submit" class="hq-submit"><span data-lang="tr">Teklif Al</span><span data-lang="en">Get a Quote</span><span data-lang="ru">Запросить смету</span></button>
+  </form>
 </section>
 
 <!-- ═══════════════════════════════════════════════ STATS -->
