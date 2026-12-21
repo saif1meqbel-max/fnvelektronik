@@ -1116,7 +1116,7 @@ footer { background: var(--ink); }
 
 /* ─── HOMEPAGE: FULL-SCREEN HERO ────────────────── */
 /* Full-bleed photo, light display type, a quick-quote bar along the bottom. */
-.hero--cinema { height: 100vh; min-height: 720px; align-items: flex-start; padding-top: 168px; }
+.hero--cinema { height: 76vh; min-height: 600px; max-height: 760px; align-items: flex-end; padding-bottom: 176px; }
 .hero--cinema::after { display: none; }
 .hero--cinema .hero-bg::after {
   background: linear-gradient(180deg, rgba(10,12,15,.55) 0%, rgba(10,12,15,.25) 35%, rgba(10,12,15,.45) 70%, rgba(10,12,15,.8) 100%);
