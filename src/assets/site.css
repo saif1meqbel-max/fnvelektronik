@@ -1,3 +1,17 @@
+/* ─── FONTS ─────────────────────────────────────── */
+/* Optima Cyrillic is a paid Linotype font. Put the licensed web files in
+   src/assets/fonts/ with these names and the whole site switches to it. */
+@font-face {
+  font-family: 'Optima Cyrillic';
+  src: url('fonts/OptimaCyrillic-Roman.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Optima Cyrillic';
+  src: url('fonts/OptimaCyrillic-Bold.woff2') format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
 /* ─── VARIABLES ─────────────────────────────────── */
 :root {
   /* Light theme. Token names are kept from the old cream/gold theme so every rule keeps
@@ -19,9 +33,12 @@
   --dark-alt:   #1E2228;
   --radius:     16px;
 
-  --f-display: 'Inter', system-ui, sans-serif;
-  --f-body:    'Inter', system-ui, sans-serif;
-  --f-hero:    'Jost', 'Inter', system-ui, sans-serif;   /* homepage hero and nav */
+  --f-display: var(--f-optima);
+  --f-body:    var(--f-optima);
+  --f-hero:    var(--f-optima);   /* homepage hero and nav */
+  /* Optima Cyrillic (licensed, self-hosted from /assets/fonts/) with Tenor Sans as a free
+     stand-in until the licensed files are added. */
+  --f-optima:  'Optima Cyrillic', 'Tenor Sans', 'Optima', 'Segoe UI', sans-serif;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -1185,4 +1202,7 @@ footer { background: var(--ink); }
 .stat { border-right-color: var(--border); }
 .stat-n { color: var(--ink); }
 .stat-l { color: var(--ink-3); }
+
+/* Optima-style faces look best without faked bold: headings use the real weights only. */
+body { font-synthesis: none; }
 
