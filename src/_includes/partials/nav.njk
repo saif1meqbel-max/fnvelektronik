@@ -1,0 +1,49 @@
+{%- set h = '' if isHome else 'index.html' -%}
+<nav class="nav{% if navSolid %} solid{% endif %}" id="mainNav">
+  <a href="index.html" class="nav-logo">
+    <img class="logo-light" src="/assets/logo-white.png?v=2" alt="FNV Elektronik">
+    <img class="logo-dark" src="/assets/logo-mark.png" alt="FNV Elektronik">
+  </a>
+  <ul class="nav-links">
+    <li><a href="{{ h }}#hakkimizda"><span data-lang="tr">Hakkımızda</span><span data-lang="en">About Us</span><span data-lang="ru">О нас</span></a></li>
+    <li>
+      <a href="{{ h }}#urunlerimiz"><span data-lang="tr">Ürünlerimiz</span><span data-lang="en">Our Products</span><span data-lang="ru">Продукты</span><span class="dd-arrow">▾</span></a>
+      <ul class="dd">
+        <li><a href="integrated-building-systems.html"><span data-lang="tr">Honeywell · Entegre Bina Sistemleri</span><span data-lang="en">Honeywell · Integrated Building Systems</span><span data-lang="ru">Honeywell · Интегрированные системы</span></a></li>
+        <li><a href="security-systems.html"><span data-lang="tr">Güvenlik Sistemleri</span><span data-lang="en">Security Systems</span><span data-lang="ru">Системы безопасности</span></a></li>
+        <li><a href="data-communications.html"><span data-lang="tr">Data ve İletişim Sistemleri</span><span data-lang="en">Data &amp; Communications</span><span data-lang="ru">Связь и данные</span></a></li>
+        <li><a href="tv-video-systems.html"><span data-lang="tr">TV ve Görüntü Sistemleri</span><span data-lang="en">TV &amp; Video Systems</span><span data-lang="ru">ТВ и видео</span></a></li>
+      </ul>
+    </li>
+{%- if isHome %}
+    <li>
+      <a href="documents.html"><span data-lang="tr">Teknik Kitaplık</span><span data-lang="en">Tech Library</span><span data-lang="ru">Библиотека</span><span class="dd-arrow">▾</span></a>
+      <ul class="dd">
+        <li><a href="documents.html"><span data-lang="tr">Belgelerimiz</span><span data-lang="en">Our Documents</span><span data-lang="ru">Документы</span></a></li>
+        <li><a href="documents.html"><span data-lang="tr">Dökümanlar</span><span data-lang="en">Downloads</span><span data-lang="ru">Загрузки</span></a></li>
+      </ul>
+    </li>
+{%- else %}
+    <li><a href="documents.html"><span data-lang="tr">Teknik Kitaplık</span><span data-lang="en">Tech Library</span><span data-lang="ru">Библиотека</span></a></li>
+{%- endif %}
+    <li><a href="references.html"><span data-lang="tr">Referanslarımız</span><span data-lang="en">References</span><span data-lang="ru">Референции</span></a></li>
+    <li class="nav-offices">
+      <a href="{{ h }}#iletisim"><span data-lang="tr">Ofisler</span><span data-lang="en">Offices</span><span data-lang="ru">Офисы</span><span class="dd-arrow">▾</span></a>
+      <ul class="dd">
+        <li><a href="istanbul.html"><span data-lang="tr">İstanbul Ofisi</span><span data-lang="en">Istanbul Office</span><span data-lang="ru">Офис в Стамбуле</span></a></li>
+        <li><a href="london.html"><span data-lang="tr">Londra Ofisi</span><span data-lang="en">London Office</span><span data-lang="ru">Офис в Лондоне</span></a></li>
+        <li><a href="middle-east-asia.html"><span data-lang="tr">Orta Doğu ve Asya Ofisi</span><span data-lang="en">Middle East &amp; Asia Office</span><span data-lang="ru">Офис на Ближнем Востоке и в Азии</span></a></li>
+      </ul>
+    </li>
+    <li><a href="{{ h }}#iletisim"><span data-lang="tr">İletişim</span><span data-lang="en">Contact</span><span data-lang="ru">Контакт</span></a></li>
+  </ul>
+  <div class="nav-right">
+    <button type="button" class="btn-nav-quote quote-trigger">
+      <span data-lang="tr">Teklif Al</span><span data-lang="en">Get Quote</span><span data-lang="ru">Смета</span>
+    </button>
+{%- for l in site.langs %}
+    <a class="lbtn{% if l == lang %} on{% endif %}" href="{{ l | langUrl(slug) }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == lang %} aria-current="true"{% endif %}>{{ l | upper }}</a>
+{%- endfor %}
+    <button class="hbg" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</nav>

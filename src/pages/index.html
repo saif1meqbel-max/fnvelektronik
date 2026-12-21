@@ -1,103 +1,13 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-  <script>try{var l=localStorage.getItem('fnv-lang');if(l==='en'||l==='ru')document.documentElement.classList.add('lang-'+l);}catch(e){}</script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="assets/logo-mark.png" type="image/png" />
-  <link rel="apple-touch-icon" href="assets/logo-mark.png" />
-  <title>FNV Elektronik — Elektrik Zayıf Akım Sistemleri</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/site.css?v=48" />
-</head>
-
-<body>
-
-<!-- ══════════════════════════════════════════ NAVIGATION -->
-<nav class="nav" id="mainNav">
-  <a href="index.html" class="nav-logo">
-    <img class="logo-light" src="assets/logo-white.png?v=2" alt="FNV Elektronik">
-    <img class="logo-dark" src="assets/logo-mark.png" alt="FNV Elektronik">
-  </a>
-
-  <ul class="nav-links">
-    <li>
-      <a href="#hakkimizda">
-        <span data-lang="tr">Hakkımızda</span>
-        <span data-lang="en">About Us</span>
-        <span data-lang="ru">О нас</span>
-      </a>
-    </li>
-
-    <li>
-      <a href="#urunlerimiz">
-        <span data-lang="tr">Ürünlerimiz</span><span data-lang="en">Our Products</span><span data-lang="ru">Продукты</span>
-        <span class="dd-arrow">▾</span>
-      </a>
-      <ul class="dd">
-        <li><a href="integrated-building-systems.html"><span data-lang="tr">Honeywell · Entegre Bina Sistemleri</span><span data-lang="en">Honeywell · Integrated Building Systems</span><span data-lang="ru">Honeywell · Интегрированные системы</span></a></li>
-        <li><a href="security-systems.html"><span data-lang="tr">Güvenlik Sistemleri</span><span data-lang="en">Security Systems</span><span data-lang="ru">Системы безопасности</span></a></li>
-        <li><a href="data-communications.html"><span data-lang="tr">Data ve İletişim Sistemleri</span><span data-lang="en">Data &amp; Communications</span><span data-lang="ru">Связь и данные</span></a></li>
-        <li><a href="tv-video-systems.html"><span data-lang="tr">TV ve Görüntü Sistemleri</span><span data-lang="en">TV &amp; Video Systems</span><span data-lang="ru">ТВ и видео</span></a></li>
-      </ul>
-    </li>
-
-    <li>
-      <a href="documents.html">
-        <span data-lang="tr">Teknik Kitaplık</span><span data-lang="en">Tech Library</span><span data-lang="ru">Библиотека</span>
-        <span class="dd-arrow">▾</span>
-      </a>
-      <ul class="dd">
-        <li><a href="documents.html"><span data-lang="tr">Belgelerimiz</span><span data-lang="en">Our Documents</span><span data-lang="ru">Документы</span></a></li>
-        <li><a href="documents.html"><span data-lang="tr">Dökümanlar</span><span data-lang="en">Downloads</span><span data-lang="ru">Загрузки</span></a></li>
-      </ul>
-    </li>
-
-    <li>
-      <a href="references.html">
-        <span data-lang="tr">Referanslarımız</span><span data-lang="en">References</span><span data-lang="ru">Референции</span>
-      </a>
-    </li>
-
-    <li class="nav-offices">
-      <a href="#iletisim">
-        <span data-lang="tr">Ofisler</span>
-        <span data-lang="en">Offices</span>
-        <span data-lang="ru">Офисы</span>
-        <span class="dd-arrow">▾</span>
-      </a>
-      <ul class="dd">
-        <li><a href="istanbul.html"><span data-lang="tr">İstanbul Ofisi</span><span data-lang="en">Istanbul Office</span><span data-lang="ru">Офис в Стамбуле</span></a></li>
-        <li><a href="london.html"><span data-lang="tr">Londra Ofisi</span><span data-lang="en">London Office</span><span data-lang="ru">Офис в Лондоне</span></a></li>
-        <li><a href="middle-east-asia.html"><span data-lang="tr">Orta Doğu ve Asya Ofisi</span><span data-lang="en">Middle East &amp; Asia Office</span><span data-lang="ru">Офис на Ближнем Востоке и в Азии</span></a></li>
-      </ul>
-    </li>
-
-    <li>
-      <a href="#iletisim">
-        <span data-lang="tr">İletişim</span><span data-lang="en">Contact</span><span data-lang="ru">Контакт</span>
-      </a>
-    </li>
-  </ul>
-
-  <div class="nav-right">
-    <button type="button" class="btn-nav-quote quote-trigger">
-      <span data-lang="tr">Teklif Al</span><span data-lang="en">Get Quote</span><span data-lang="ru">Смета</span>
-    </button>
-    <button class="lbtn on" onclick="setLang('tr')">TR</button>
-    <button class="lbtn" onclick="setLang('en')">EN</button>
-    <button class="lbtn" onclick="setLang('ru')">RU</button>
-    <button class="hbg" aria-label="Menü">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-
+---
+title:
+  tr: "FNV Elektronik — Elektrik Zayıf Akım Sistemleri"
+  en: "FNV Elektronik — Low-Current Electrical Systems"
+  ru: "FNV Elektronik — Слаботочные системы"
+footer: home
+---
 <!-- ══════════════════════════════════════════════ HERO -->
 <section class="hero">
-  <div class="hero-bg" id="heroBg" style="background-image:url('assets/hero-istanbul.png')"></div>
+  <div class="hero-bg" id="heroBg" style="background-image:url('/assets/hero-istanbul.png')"></div>
   <div class="hero-content">
     <div class="hero-tag">
       <span data-lang="tr">Elektrik Zayıf Akım Sistemleri — 2005'ten Beri</span>
@@ -162,7 +72,7 @@
   <div class="about-inner">
     <div class="about-img-wrap about-logo-wrap rvl">
       <div class="about-logo-panel">
-        <img class="about-logo" src="assets/logo-mark.png?v=2" alt="FNV Elektronik" />
+        <img class="about-logo" src="/assets/logo-mark.png?v=2" alt="FNV Elektronik" />
       </div>
       <div class="about-band">
         <span class="about-band-text"><span data-lang="tr">Kuruluş Yılı</span><span data-lang="en">Founded</span><span data-lang="ru">Основана</span></span>
@@ -739,7 +649,7 @@
     <div class="refs-grid">
       <div class="ref-card rv d1">
         <div class="ref-imgwrap">
-          <img class="ref-img" src="assets/projects/ref32-halkbank-headquarters.png" alt="Halkbank Genel Müdürlük" loading="lazy" />
+          <img class="ref-img" src="/assets/projects/ref32-halkbank-headquarters.png" alt="Halkbank Genel Müdürlük" loading="lazy" />
           <span class="ref-year">2025</span>
         </div>
         <div class="ref-body">
@@ -750,7 +660,7 @@
       </div>
       <div class="ref-card rv d3">
         <div class="ref-imgwrap">
-          <img class="ref-img" src="assets/projects/ref34-regnum-carya-antalya.png" alt="Regnum Carya Golf ve Spa Resort" loading="lazy" />
+          <img class="ref-img" src="/assets/projects/ref34-regnum-carya-antalya.png" alt="Regnum Carya Golf ve Spa Resort" loading="lazy" />
           <span class="ref-year">2023</span>
         </div>
         <div class="ref-body">
@@ -761,7 +671,7 @@
       </div>
       <div class="ref-card rv d1">
         <div class="ref-imgwrap">
-          <img class="ref-img" src="assets/projects/ref21-otrobanda-hastanesi.jpg?v=2" alt="Curaçao Medical Center" loading="lazy" />
+          <img class="ref-img" src="/assets/projects/ref21-otrobanda-hastanesi.jpg?v=2" alt="Curaçao Medical Center" loading="lazy" />
           <span class="ref-year">2020</span>
         </div>
         <div class="ref-body">
@@ -772,7 +682,7 @@
       </div>
       <div class="ref-card rv d2">
         <div class="ref-imgwrap">
-          <img class="ref-img" src="assets/projects/ref20-kempinski-bodrum.jpg?v=2" alt="Kempinski Residences Barbaros Reserve Bodrum" loading="lazy" />
+          <img class="ref-img" src="/assets/projects/ref20-kempinski-bodrum.jpg?v=2" alt="Kempinski Residences Barbaros Reserve Bodrum" loading="lazy" />
           <span class="ref-year">2017</span>
         </div>
         <div class="ref-body">
@@ -783,7 +693,7 @@
       </div>
       <div class="ref-card rv d3">
         <div class="ref-imgwrap">
-          <img class="ref-img" src="assets/projects/ref35-ziraat-bankasi-maltepe.png" alt="Ziraat Bankası Maltepe Merkez Binası" loading="lazy" />
+          <img class="ref-img" src="/assets/projects/ref35-ziraat-bankasi-maltepe.png" alt="Ziraat Bankası Maltepe Merkez Binası" loading="lazy" />
           <span class="ref-year">2014</span>
         </div>
         <div class="ref-body">
@@ -794,7 +704,7 @@
       </div>
       <div class="ref-card rv d2">
         <div class="ref-imgwrap">
-          <img class="ref-img" src="assets/projects/ref38-tashkent-airport.png" alt="Taşkent Uluslararası Havalimanı" loading="lazy" />
+          <img class="ref-img" src="/assets/projects/ref38-tashkent-airport.png" alt="Taşkent Uluslararası Havalimanı" loading="lazy" />
           <span class="ref-year">2019</span>
         </div>
         <div class="ref-body">
@@ -806,7 +716,7 @@
     </div>
 
     <figure class="refs-map rv">
-      <img src="assets/references-global-map.jpg" alt="FNV Elektronik international project locations" loading="lazy" width="1024" height="772" />
+      <img src="/assets/references-global-map.jpg" alt="FNV Elektronik international project locations" loading="lazy" width="1024" height="772" />
     </figure>
 
     <div class="refs-more rv">
@@ -882,7 +792,7 @@
       <h2><span data-lang="tr">Tüm Çözümleri Keşfedin</span><span data-lang="en">Explore All Solutions</span><span data-lang="ru">Изучить все решения</span></h2>
       <p><span data-lang="tr">Tüm ürün ve sistem çözümlerimizi içeren dijital kataloğumuzu indirin.</span><span data-lang="en">Download our digital catalogue covering all products and system solutions.</span><span data-lang="ru">Скачайте наш цифровой каталог со всеми продуктами и решениями.</span></p>
     </div>
-    <a href="assets/REF_yapi_katalog.pdf" target="_blank" rel="noopener" class="btn-white rv d2">
+    <a href="/assets/REF_yapi_katalog.pdf" target="_blank" rel="noopener" class="btn-white rv d2">
       <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2v10M5 8l4 4 4-4M3 14h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span data-lang="tr">Kataloğu İndir</span><span data-lang="en">Download Catalogue</span><span data-lang="ru">Скачать каталог</span>
     </a>
@@ -961,89 +871,3 @@
 </section>
 
 <!-- ════════════════════════════════════════════ FOOTER -->
-<footer>
-  <div class="ft-top">
-    <div>
-      <img class="ft-brand-logo" src="assets/logo-white.png?v=2" alt="FNV Elektronik">
-      <p class="ft-brand-sub">
-        <span data-lang="tr">Elektrik Zayıf Akım Sistemleri alanında güvenilir çözüm ortağınız. 2005'ten bu yana hizmetinizdeyiz.</span>
-        <span data-lang="en">Your trusted partner for low-current systems. Serving you since 2005.</span>
-        <span data-lang="ru">Надёжный партнёр в слаботочных системах. Работаем с 2005 года.</span>
-      </p>
-    </div>
-    <div class="ft-col-services">
-      <p class="ft-col-head"><span data-lang="tr">Hizmetler</span><span data-lang="en">Services</span><span data-lang="ru">Услуги</span></p>
-      <ul class="ft-links ft-links--2col">
-        <li><a href="#svc-fire"><span data-lang="tr">Yangın Alarm Sistemleri</span><span data-lang="en">Fire Alarm Systems</span><span data-lang="ru">Пожарная сигнализация</span></a></li>
-        <li><a href="#svc-access"><span data-lang="tr">Erişim Kontrol</span><span data-lang="en">Access Control</span><span data-lang="ru">Контроль доступа</span></a></li>
-        <li><a href="#svc-data"><span data-lang="tr">Data ve Altyapı</span><span data-lang="en">Data & Infrastructure</span><span data-lang="ru">Data и инфраструктура</span></a></li>
-        <li><a href="#svc-hotel-door"><span data-lang="tr">Otel Kapı Sistemleri</span><span data-lang="en">Hotel Door Systems</span><span data-lang="ru">Дверные системы для отелей</span></a></li>
-        <li><a href="#svc-pa"><span data-lang="tr">Genel Anons ve Sesli Alarm</span><span data-lang="en">Public Announcement</span><span data-lang="ru">Оповещение</span></a></li>
-        <li><a href="#svc-mechanical"><span data-lang="tr">Mekanik Otomasyon</span><span data-lang="en">Mechanical Automation</span><span data-lang="ru">Механическая автоматизация</span></a></li>
-        <li><a href="#svc-phone"><span data-lang="tr">Telefon Sistemleri</span><span data-lang="en">Phone Systems</span><span data-lang="ru">Телефонные системы</span></a></li>
-        <li><a href="#svc-intercom"><span data-lang="tr">IP İntercom</span><span data-lang="en">IP Intercom</span><span data-lang="ru">IP-домофон</span></a></li>
-        <li><a href="#svc-cctv"><span data-lang="tr">CCTV</span><span data-lang="en">CCTV</span><span data-lang="ru">Видеонаблюдение</span></a></li>
-        <li><a href="#svc-lighting"><span data-lang="tr">Bina ve Aydınlatma Otomasyonu</span><span data-lang="en">Building & Lighting Automation</span><span data-lang="ru">Автоматизация зданий</span></a></li>
-        <li><a href="#svc-nurse"><span data-lang="tr">Hemşire Çağrı ve Mavi Kod</span><span data-lang="en">Nurse Call & Code Blue</span><span data-lang="ru">Вызов медсестры</span></a></li>
-        <li><a href="#svc-iptv"><span data-lang="tr">IPTV Sistemleri</span><span data-lang="en">IPTV Systems</span><span data-lang="ru">IPTV-системы</span></a></li>
-      </ul>
-      <p class="ft-col-head ft-col-head--sub"><span data-lang="tr">Ürün Kategorileri</span><span data-lang="en">Product Categories</span><span data-lang="ru">Категории продуктов</span></p>
-      <ul class="ft-links">
-        <li><a href="integrated-building-systems.html"><span data-lang="tr">Entegre Bina Sistemleri</span><span data-lang="en">Integrated Building Systems</span><span data-lang="ru">Интегрированные системы</span></a></li>
-        <li><a href="security-systems.html"><span data-lang="tr">Güvenlik Sistemleri</span><span data-lang="en">Security Systems</span><span data-lang="ru">Системы безопасности</span></a></li>
-        <li><a href="data-communications.html"><span data-lang="tr">Data ve İletişim</span><span data-lang="en">Data &amp; Comms</span><span data-lang="ru">Связь и данные</span></a></li>
-        <li><a href="tv-video-systems.html"><span data-lang="tr">TV ve Görüntü</span><span data-lang="en">TV &amp; Video</span><span data-lang="ru">ТВ и видео</span></a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="ft-col-head"><span data-lang="tr">Şirket</span><span data-lang="en">Company</span><span data-lang="ru">Компания</span></p>
-      <ul class="ft-links">
-        <li><a href="#hakkimizda"><span data-lang="tr">Hakkımızda</span><span data-lang="en">About Us</span><span data-lang="ru">О нас</span></a></li>
-        <li><a href="#hizmetler"><span data-lang="tr">Hizmetlerimiz</span><span data-lang="en">Our Services</span><span data-lang="ru">Услуги</span></a></li>
-        <li><a href="#urunlerimiz"><span data-lang="tr">Ürünlerimiz</span><span data-lang="en">Products</span><span data-lang="ru">Продукция</span></a></li>
-        <li><a href="references.html"><span data-lang="tr">Referanslarımız</span><span data-lang="en">References</span><span data-lang="ru">Референции</span></a></li>
-        <li><a href="documents.html"><span data-lang="tr">Teknik Kitaplık</span><span data-lang="en">Tech Library</span><span data-lang="ru">Библиотека</span></a></li>
-        <li><a href="istanbul.html"><span data-lang="tr">İstanbul Ofisi</span><span data-lang="en">Istanbul Office</span><span data-lang="ru">Офис в Стамбуле</span></a></li>
-        <li><a href="london.html"><span data-lang="tr">Londra Ofisi</span><span data-lang="en">London Office</span><span data-lang="ru">Офис в Лондоне</span></a></li>
-        <li><a href="middle-east-asia.html"><span data-lang="tr">Orta Doğu ve Asya Ofisi</span><span data-lang="en">Middle East &amp; Asia Office</span><span data-lang="ru">Офис на Ближнем Востоке и в Азии</span></a></li>
-
-        <li><a href="privacy-policy.html"><span data-lang="tr">Gizlilik Politikası</span><span data-lang="en">Privacy Policy</span><span data-lang="ru">Политика конфиденциальности</span></a></li>
-        <li><a href="cookie-policy.html"><span data-lang="tr">Çerez Politikası</span><span data-lang="en">Cookie Policy</span><span data-lang="ru">Политика cookie</span></a></li>
-        <li><a href="#iletisim"><span data-lang="tr">İletişim</span><span data-lang="en">Contact</span><span data-lang="ru">Контакт</span></a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="ft-col-head"><span data-lang="tr">İletişim</span><span data-lang="en">Contact</span><span data-lang="ru">Контакт</span></p>
-      <ul class="ft-links">
-        <li><a href="mailto:info@fnvelektronik.com">info@fnvelektronik.com</a></li>
-        <li><a href="https://www.fnvelektronik.com" target="_blank">www.fnvelektronik.com</a></li>
-      </ul>
-      <div class="ft-social">
-        <a href="https://www.instagram.com/fnvelektronik/" class="ft-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-        </a>
-        <a href="https://www.facebook.com/p/FNV-Elektronik-100063649779411/" class="ft-social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 3H10c-2.761 0-5 2.239-5 5v3H3.5a.5.5 0 0 0-.5.5V14c0 .276.224.5.5.5H5v7.5a.5.5 0 0 0 .5.5H9a.5.5 0 0 0 .5-.5V14.5h3.05a.5.5 0 0 0 .496-.438l.45-3.5a.5.5 0 0 0-.494-.562H9.5V8c0-.827.673-1.5 1.5-1.5h3a.5.5 0 0 0 .5-.5V3.5a.5.5 0 0 0-.5-.5z"/></svg>
-        </a>
-      </div>
-      <div class="ft-qr">
-        <img class="ft-qr-img" src="assets/digital-business-card-qr.png?v=2" alt="FNV Elektronik digital business card QR code" width="108" height="108" loading="lazy" />
-        <p class="ft-qr-label"><span data-lang="tr">Dijital Kartvizit</span><span data-lang="en">Digital Business Card</span><span data-lang="ru">Цифровая визитка</span></p>
-        <p class="ft-qr-hint"><span data-lang="tr">Okutmak için telefonunuzla tarayın</span><span data-lang="en">Scan with your phone to view</span><span data-lang="ru">Отсканируйте телефоном</span></p>
-      </div>
-    </div>
-  </div>
-  <div class="ft-bottom">
-    <span>© 2026 FNV Elektronik · <span data-lang="tr">Tüm Hakları Saklıdır</span><span data-lang="en">All Rights Reserved</span><span data-lang="ru">Все права защищены</span></span>
-    <span class="ft-legal-links">
-      <a href="privacy-policy.html" class="ft-legal-link"><span data-lang="tr">Gizlilik Politikası</span><span data-lang="en">Privacy Policy</span><span data-lang="ru">Политика конфиденциальности</span></a>
-      <span class="ft-legal-sep">·</span>
-      <a href="cookie-policy.html" class="ft-legal-link"><span data-lang="tr">Çerez Politikası</span><span data-lang="en">Cookie Policy</span><span data-lang="ru">Политика cookie</span></a>
-    </span>
-    <span>İstanbul · London · <span data-lang="tr">Orta Doğu/Asya</span><span data-lang="en">Middle East/Asia</span><span data-lang="ru">Ближний Восток/Азия</span></span>
-  </div>
-</footer>
-
-<script src="assets/site.js?v=45"></script>
-</body>
-</html>

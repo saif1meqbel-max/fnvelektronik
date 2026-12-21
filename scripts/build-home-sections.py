@@ -168,7 +168,7 @@ def lang_span(tr, en, ru):
     return f'<span data-lang="tr">{tr}</span><span data-lang="en">{en}</span><span data-lang="ru">{ru}</span>'
 
 def load_icons():
-    text = (ROOT / 'index.html').read_text(encoding='utf-8')
+    text = (ROOT / 'src' / 'pages' / 'index.html').read_text(encoding='utf-8')
     icons = {}
     for m in re.finditer(r'<a href="([^"]+)" class="sc-card[^"]*">\s*<span class="sc-n">(\d+)</span>\s*(<svg class="sc-icon"[^>]*>.*?</svg>)', text, re.DOTALL):
         icons[m.group(1)] = m.group(3)
@@ -315,7 +315,7 @@ def main():
     icons = load_icons()
     if len(icons) != 12:
         raise SystemExit(f'Expected 12 icons, got {len(icons)}')
-    text = (ROOT / 'index.html').read_text(encoding='utf-8')
+    text = (ROOT / 'src' / 'pages' / 'index.html').read_text(encoding='utf-8')
     # services grid + preview
     start = text.index('    <div class="sg sg-12">')
     end = text.index('<!-- ════════════════════════════════════════ OUR PRODUCTS -->')
@@ -324,10 +324,8 @@ def main():
     pstart = text.index('    <div class="prod-grid prod-grid-4">')
     pend = text.index('    </div>\n  </div>\n</section>\n\n<!-- ════════════════════════════════════════ REFERENCES -->')
     text = text[:pstart] + PRODUCTS + text[pend:]
-    text = text.replace('assets/site.css?v=37', 'assets/site.css?v=38')
-    text = text.replace('assets/site.js?v=34', 'assets/site.js?v=38')
-    (ROOT / 'index.html').write_text(text, encoding='utf-8')
-    print('index.html updated')
+    (ROOT / 'src' / 'pages' / 'index.html').write_text(text, encoding='utf-8')
+    print('src/pages/index.html updated')
 
 if __name__ == '__main__':
     main()

@@ -12,13 +12,11 @@ function setLang(l) {
   document.querySelectorAll('.lbtn').forEach(b => b.classList.toggle('on', b.textContent.trim().toLowerCase() === l));
 }
 
+// Each language now has its own page (TR at /, EN at /en/, RU at /ru/), so the
+// language comes from <html lang>. setLang keeps the body/html classes in sync for
+// markup that site.js builds at runtime with all three languages in it.
 (function initLang() {
-  let l = 'tr';
-  try {
-    const stored = localStorage.getItem(LANG_KEY);
-    if (stored && VALID_LANGS.has(stored)) l = stored;
-  } catch (_) {}
-  setLang(l);
+  setLang(document.documentElement.lang || 'tr');
 })();
 
 const nav = document.getElementById('mainNav');

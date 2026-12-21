@@ -115,7 +115,7 @@ a { text-decoration: none; color: inherit; }
 
 /* Lang + hamburger */
 .nav-right { display: flex; align-items: center; gap: 6px; justify-self: end; }
-.lbtn { background: none; border: 1px solid rgba(255,255,255,.3); color: rgba(255,255,255,.7); font-family: var(--f-body); font-size: .68rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; cursor: pointer; transition: all .25s; border-radius: 1px; }
+.lbtn { display: inline-block; line-height: normal; background: none; border: 1px solid rgba(255,255,255,.3); color: rgba(255,255,255,.7); font-family: var(--f-body); font-size: .68rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; cursor: pointer; transition: all .25s; border-radius: 1px; }
 .lbtn:hover, .lbtn.on { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.65); color: #fff; }
 .nav.sc .lbtn { border-color: var(--border); color: var(--ink-3); }
 .nav.sc .lbtn:hover, .nav.sc .lbtn.on { background: var(--gold-pale); border-color: var(--gold); color: var(--gold); }
